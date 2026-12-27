@@ -70,6 +70,10 @@
   name: Piloterr
   site: https://www.piloterr.com
   kind: Scraping APIs
+- id: proxy-monster
+  name: proxy.monster
+  site: https://proxy.monster
+  kind: Proxies
 - id: scrapeatlas
   name: ScrapeAtlas
   site: https://scrapeatlas.com

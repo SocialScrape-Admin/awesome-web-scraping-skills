@@ -921,3 +921,16 @@
   install: npx skills add karthikbala/FetchX --skill build-crawler
   skills_sh: karthikbala/fetchx/build-crawler
   added: 2026-12-21
+
+- id: proxy-monster
+  name: proxy-monster
+  vendor: proxy-monster
+  type: official-vendor
+  category: proxies
+  repo: proxy-monster/docs
+  url: https://github.com/proxy-monster/docs/tree/main/skills/proxy-monster
+  description: Generate proxy lists with country targeting and rotating or sticky sessions, write connection code, and check or order proxies through the proxy.monster MCP server or REST API.
+  paid_api: true
+  capabilities: [proxies, sdk-guides]
+  install: npx skills add proxy-monster/docs
+  added: 2026-12-27
