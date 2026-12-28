@@ -162,3 +162,7 @@
   name: FetchX
   site: https://fetchx.ai
   kind: Web scraping API and crawler builder
+- id: fieldgrid
+  name: FieldGrid
+  site: https://fieldgrid-mcp.pages.dev
+  kind: Public web data MCP server and REST API
