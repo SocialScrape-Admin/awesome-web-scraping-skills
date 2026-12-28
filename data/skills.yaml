@@ -499,6 +499,62 @@
   install: npx skills add everyinfra/everyinfra-agent-plugins --skill everyinfra
   added: 2026-12-16
 
+- id: ping-network-scrape-web-page
+  name: scrape-web-page
+  vendor: ping-network
+  type: official-vendor
+  category: scraping-apis
+  repo: ping-network/web-scraping-skills
+  url: https://github.com/ping-network/web-scraping-skills/tree/main/skills/scrape-web-page
+  description: Read a public web page as Markdown or HTML, with optional JavaScript rendering and a choice of country, through the Ping Network MCP server or HTTP API.
+  paid_api: false
+  capabilities: [js-rendering, markdown-output]
+  install: npx skills add ping-network/web-scraping-skills --skill scrape-web-page
+  skills_sh: ping-network/web-scraping-skills/scrape-web-page
+  added: 2026-12-28
+
+- id: ping-network-web-pages-to-csv
+  name: web-pages-to-csv
+  vendor: ping-network
+  type: official-vendor
+  category: crawling-search
+  repo: ping-network/web-scraping-skills
+  url: https://github.com/ping-network/web-scraping-skills/tree/main/skills/web-pages-to-csv
+  description: Collect the same fields from a list of public pages into CSV or JSON, one row per page, with the source URL and the time of reading.
+  paid_api: false
+  capabilities: [js-rendering, structured-extraction]
+  install: npx skills add ping-network/web-scraping-skills --skill web-pages-to-csv
+  skills_sh: ping-network/web-scraping-skills/web-pages-to-csv
+  added: 2026-12-28
+
+- id: ping-network-compare-page-by-country
+  name: compare-page-by-country
+  vendor: ping-network
+  type: official-vendor
+  category: scraping-apis
+  repo: ping-network/web-scraping-skills
+  url: https://github.com/ping-network/web-scraping-skills/tree/main/skills/compare-page-by-country
+  description: Open one public page from several countries and list what differs, such as price, currency, language or stock.
+  paid_api: false
+  capabilities: [js-rendering, markdown-output]
+  install: npx skills add ping-network/web-scraping-skills --skill compare-page-by-country
+  skills_sh: ping-network/web-scraping-skills/compare-page-by-country
+  added: 2026-12-28
+
+- id: ping-network-residential-proxy-setup
+  name: residential-proxy-setup
+  vendor: ping-network
+  type: official-vendor
+  category: proxies
+  repo: ping-network/web-scraping-skills
+  url: https://github.com/ping-network/web-scraping-skills/tree/main/skills/residential-proxy-setup
+  description: Connect Python requests, Scrapy, Playwright, Puppeteer or Node.js to Ping Network residential proxies and set the country and session.
+  paid_api: true
+  capabilities: [proxies, sdk-guides]
+  install: npx skills add ping-network/web-scraping-skills --skill residential-proxy-setup
+  skills_sh: ping-network/web-scraping-skills/residential-proxy-setup
+  added: 2026-12-28
+
 # --------------------------------------------------------------------------
 # Official: open-source tool and library authors
 # --------------------------------------------------------------------------
