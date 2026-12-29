@@ -201,6 +201,19 @@
   install: npx skills add xfeedapi/xfeedapi-mcp --skill x-timeline-search
   added: 2026-12-21
 
+- id: arcmira-youtube-transcript-search
+  name: youtube-transcript-search
+  vendor: arcmira
+  type: official-vendor
+  category: platform-specific
+  repo: arcmira/mcp
+  url: https://github.com/arcmira/mcp/tree/master/plugins/arcmira/skills/youtube-transcript-search
+  description: Search spoken quotes across YouTube transcripts and fetch timestamped transcript windows as structured JSON.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add arcmira/mcp --skill youtube-transcript-search
+  added: 2026-12-29
+
 - id: groundsocial-skills
   name: brand-mention-scan, creator-vetting, subreddit-research and more
   vendor: groundsocial

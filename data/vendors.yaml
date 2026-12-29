@@ -10,6 +10,10 @@
   name: Apify
   site: https://apify.com
   kind: Scraping platform & Actor marketplace
+- id: arcmira
+  name: Arcmira
+  site: https://arcmira.com
+  kind: YouTube transcript search and monitoring API
 - id: bright-data
   name: Bright Data
   site: https://brightdata.com
