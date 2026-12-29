@@ -162,3 +162,7 @@
   name: FetchX
   site: https://fetchx.ai
   kind: Web scraping API and crawler builder
+- id: socialscrape
+  name: SocialScrape
+  site: https://socialscrape.dev
+  kind: Social media data API
