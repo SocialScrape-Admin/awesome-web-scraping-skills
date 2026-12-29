@@ -162,3 +162,7 @@
   name: FetchX
   site: https://fetchx.ai
   kind: Web scraping API and crawler builder
+- id: upvotepulse
+  name: UpvotePulse
+  site: https://upvotepulse.com/
+  kind: Read-only Reddit public data & monitoring API
