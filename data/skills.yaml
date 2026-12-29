@@ -499,6 +499,20 @@
   install: npx skills add everyinfra/everyinfra-agent-plugins --skill everyinfra
   added: 2026-12-16
 
+- id: replynodes-url-to-markdown
+  name: url-to-markdown
+  vendor: replynodes
+  type: official-vendor
+  category: scraping-apis
+  repo: replynodes/replynodes-agent-skills
+  url: https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown
+  catalog: true
+  description: Fetch a public web page as clean Markdown for LLM context through the keyless ReplyNodes Markdown endpoint.
+  paid_api: false
+  capabilities: [markdown-output]
+  install: npx skills add replynodes/replynodes-agent-skills
+  added: 2026-12-29
+
 # --------------------------------------------------------------------------
 # Official: open-source tool and library authors
 # --------------------------------------------------------------------------

@@ -162,3 +162,7 @@
   name: FetchX
   site: https://fetchx.ai
   kind: Web scraping API and crawler builder
+- id: replynodes
+  name: ReplyNodes
+  site: https://replynodes.com
+  kind: Web data API and MCP server for AI agents
