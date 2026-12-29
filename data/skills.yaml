@@ -894,6 +894,19 @@
   install: npx skills add Aurelix-Solutions-Hub/aurelix-skills
   added: 2026-12-12
 
+- id: fuelmyagent-local-business-leads
+  name: find-business-leads, business-trust-check and more
+  vendor: fuelmyagent
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: FuelMyAgent/local-business-leads
+  url: https://github.com/FuelMyAgent/local-business-leads/tree/main/skills
+  description: Build local business lists with phone, website and email from Google Maps, Yellow Pages and similar directories, and check BBB ratings, through Apify Actors.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add FuelMyAgent/local-business-leads
+  added: 2026-12-29
+
 - id: soldfetch-ebay-data
   name: ebay-data
   vendor: soldfetch

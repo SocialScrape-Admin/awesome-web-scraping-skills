@@ -162,3 +162,7 @@
   name: FetchX
   site: https://fetchx.ai
   kind: Web scraping API and crawler builder
+- id: fuelmyagent
+  name: FuelMyAgent
+  site: https://fuelmyagent.com
+  kind: Pre-built scrapers on Apify
