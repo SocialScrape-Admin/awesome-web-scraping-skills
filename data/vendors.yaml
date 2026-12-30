@@ -222,3 +222,7 @@
   name: Webcrawl
   site: https://webcrawl.app
   kind: Open-source web search, scrape, map and crawl
+- id: proxy-monster
+  name: proxy.monster
+  site: https://proxy.monster
+  kind: Proxies
