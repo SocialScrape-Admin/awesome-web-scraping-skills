@@ -12,6 +12,7 @@ Skills built for one platform or data source (social networks, e-commerce, SERPs
 - [**watch-video**](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/watch-video) by [Suprsonic](https://suprsonic.ai) - Watch a public video (YouTube, Instagram, TikTok and others) from its link through the Suprsonic API, which returns timed still pictures and the spoken words, with nothing to install.<br><sub>⭐ 0 · 🔑 API key · `JSON`</sub>
 - [**x-timeline-search**](https://github.com/xfeedapi/xfeedapi-mcp/tree/main/skills/x-timeline-search) by [XFeedAPI](https://xfeedapi.com) - Search public X (Twitter) posts and read timelines and replies as JSON with post URLs, timestamps and engagement counts.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Search`</sub>
 - [**ebay-data**](https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data) by [SoldFetch](https://soldfetch.com) - Fetch public eBay sold and active listings, category results and item details for resale pricing research through SoldFetch MCP or REST.<br><sub>⭐ 0 · ⬇ 1 · 🔑 API key · `JSON`</sub>
+- [**youtube-transcript-search**](https://github.com/arcmira/mcp/tree/master/plugins/arcmira/skills/youtube-transcript-search) by [Arcmira](https://arcmira.com) - Search spoken quotes across YouTube transcripts and fetch timestamped transcript windows as structured JSON.<br><sub>🔑 API key · `JSON` · `Search`</sub>
 - [**youtube-transcript**](https://github.com/Plainprobe/plainprobe-skills/tree/main/skills/youtube-transcript) by [Plainprobe](https://apify.com/plainprobe) - Get transcripts of YouTube videos, playlists, channels or search results as clean text, timestamped segments and RAG-ready chunks through the Plainprobe Actor on Apify.<br><sub>🔑 API key · `JSON`</sub>
 - [**youtube-transcript**](https://github.com/TranscriptFetch/youtube-transcript-skill/tree/main/skills/youtube-transcript) by [TranscriptFetch](https://transcriptfetch.com) - Get YouTube video transcripts with timestamps, with AI transcription when a video has no captions, and find videos by search, channel or playlist through the TranscriptFetch API.<br><sub>🔑 API key · `JSON` · `Search`</sub>
 - [**open-aso**](https://github.com/Weld00/open-aso) by [ASOAPI](https://asoapi.dev) - Fetch App Store and Google Play app details, reviews, charts and keyword data through ASOAPI for competitor and app store optimization research.<br><sub>🔑 API key · `JSON` · `Search`</sub>
@@ -24,6 +25,7 @@ npx skills add jcaiagent7143-ui/linkdigest-mcp
 npx skills add founden-bot/suprsonic-skills --skill watch-video
 npx skills add xfeedapi/xfeedapi-mcp --skill x-timeline-search
 npx skills add ecom-crawl/soldfetch-agent-skills --skill ebay-data
+npx skills add arcmira/mcp --skill youtube-transcript-search
 npx skills add Plainprobe/plainprobe-skills --skill youtube-transcript
 npx skills add TranscriptFetch/youtube-transcript-skill
 npx skills add Weld00/open-aso --skill open-aso

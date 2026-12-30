@@ -7,7 +7,7 @@
 
 **A curated, auto-ranked list of [Agent Skills](https://agentskills.io) that teach Claude Code, Cursor, Codex and other AI agents to scrape the web.**
 
-![Skills](https://img.shields.io/badge/skills-79-2563eb) ![Vendors](https://img.shields.io/badge/official%20vendors-51-16a34a) ![Free](https://img.shields.io/badge/free%20%2F%20open%20source-22-f59e0b) ![Updated](https://img.shields.io/badge/updated-2026--12--29-6b7280) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills/blob/main/CONTRIBUTING.md)
+![Skills](https://img.shields.io/badge/skills-80-2563eb) ![Vendors](https://img.shields.io/badge/official%20vendors-52-16a34a) ![Free](https://img.shields.io/badge/free%20%2F%20open%20source-22-f59e0b) ![Updated](https://img.shields.io/badge/updated-2026--12--29-6b7280) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills/blob/main/CONTRIBUTING.md)
 
 <sub>Stats refreshed daily · Ranked by GitHub stars + installs · Curated by <a href="https://www.reddit.com/r/WebScrapingInsider/">The Web Scraping Insider</a></sub>
 
@@ -585,6 +585,20 @@ npx skills add ecom-crawl/soldfetch-agent-skills --skill ebay-data
 
 </details>
 
+### Arcmira
+
+<sub>YouTube transcript search and monitoring API · [arcmira.com](https://arcmira.com) · [all Arcmira skills](vendors/arcmira.md)</sub>
+
+- [**youtube-transcript-search**](https://github.com/arcmira/mcp/tree/master/plugins/arcmira/skills/youtube-transcript-search) - Search spoken quotes across YouTube transcripts and fetch timestamped transcript windows as structured JSON.<br><sub>🔑 API key · `JSON` · `Search`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add arcmira/mcp --skill youtube-transcript-search
+```
+
+</details>
+
 ### ASOAPI
 
 <sub>App Store & Google Play intelligence API · [asoapi.dev](https://asoapi.dev) · [all ASOAPI skills](vendors/asoapi.md)</sub>
@@ -919,6 +933,7 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 | [fetcher](https://github.com/zytelabs/claude-webscraping-skills) | Zyte | ✅ |  |  |  | ✅ |  |  |  |  |
 | [brand-mention-scan](https://github.com/shivanshmehendiratta/groundsocial-skills) | Groundsocial |  |  |  |  | ✅ | ✅ |  |  |  |
 | [ebay-data](https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data) | SoldFetch |  |  |  |  | ✅ |  |  |  |  |
+| [youtube-transcript-search](https://github.com/arcmira/mcp/tree/master/plugins/arcmira/skills/youtube-transcript-search) | Arcmira |  |  |  |  | ✅ | ✅ |  |  |  |
 | [social-listening-research](https://github.com/FeedMCP/skills) | FeedMCP |  |  |  |  | ✅ | ✅ |  |  |  |
 | [scrappey](https://github.com/pim97/scrappey-skill) | Scrappey |  | ✅ | ✅ |  | ✅ |  | ✅ |  |  |
 | [@decodo/agent-skills](https://decodo.com/agent-skills) | Decodo | ✅ |  |  |  |  |  | ✅ | ✅ |  |
@@ -950,7 +965,7 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 - [🛠️ Scraper Building & SDKs](categories/scraper-building.md) (5) - Skills that help the agent write, deploy and maintain scraper code.
 - [🧩 Open-Source Libraries](categories/open-source.md) (4) - Skills for free, self-hosted scraping libraries. No API key needed.
 - [📚 General Scraping Guides](categories/guides.md) (6) - Community skills that teach scraping techniques and best practices.
-- [🎯 Platform-Specific](categories/platform-specific.md) (11) - Skills built for one platform or data source (social networks, e-commerce, SERPs).
+- [🎯 Platform-Specific](categories/platform-specific.md) (12) - Skills built for one platform or data source (social networks, e-commerce, SERPs).
 
 ## Related lists and directories
 
