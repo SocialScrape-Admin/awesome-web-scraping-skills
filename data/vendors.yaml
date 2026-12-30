@@ -218,3 +218,7 @@
   name: PrivateByte
   site: https://privatebyte.com/data
   kind: Structured web data API and proxy infrastructure
+- id: webcrawl
+  name: Webcrawl
+  site: https://webcrawl.app
+  kind: Open-source web search, scrape, map and crawl
