@@ -246,3 +246,7 @@
   name: ReplyNodes
   site: https://replynodes.com
   kind: Web data API and MCP server for AI agents
+- id: upvotepulse
+  name: UpvotePulse
+  site: https://upvotepulse.com/
+  kind: Read-only Reddit public data & monitoring API
