@@ -1226,3 +1226,17 @@
   capabilities: [crawling, structured-extraction, markdown-output, search, anti-bot]
   install: npx skills add motherlodelab/magpie
   added: 2026-12-28
+
+- id: fieldgrid-web-data
+  name: fieldgrid-web-data, app-store-review-intelligence and startup-jobs-intel
+  vendor: fieldgrid
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: fieldgridapi/fieldgrid-mcp
+  url: https://github.com/fieldgridapi/fieldgrid-mcp/tree/main/skills/fieldgrid-web-data
+  description: Extract structured public JSON from Apple App Store, Google Play, Shopify stores, Shopify App Store, Chrome Web Store, ATS job boards, Y Combinator, Hacker News and Bluesky through the FieldGrid remote MCP server.
+  paid_api: false
+  capabilities: [structured-extraction, search]
+  install: npx skills add fieldgridapi/fieldgrid-mcp --skill fieldgrid-web-data
+  skills_sh: fieldgridapi/fieldgrid-mcp/fieldgrid-web-data
+  added: 2026-12-28

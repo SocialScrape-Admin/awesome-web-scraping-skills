@@ -234,3 +234,7 @@
   name: Ping Network
   site: https://pingnetwork.io
   kind: Scraping API & residential proxies
+- id: fieldgrid
+  name: FieldGrid
+  site: https://fieldgrid-mcp.pages.dev
+  kind: Public web data MCP server and REST API
