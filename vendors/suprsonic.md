@@ -8,13 +8,16 @@ Search, scraping & enrichment API · [https://suprsonic.ai](https://suprsonic.ai
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
 | [suprsonic-web-data](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/suprsonic-web-data) | Scraping APIs & Unblockers | 0 | 1 | 12.1 |
+| [watch-video](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/watch-video) | Platform-Specific | 0 | – | 10.0 |
 
 - [**suprsonic-web-data**](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/suprsonic-web-data) - Search Google (web, News, Shopping, Maps places and reviews) and turn pages into Markdown through the Suprsonic API, including JavaScript-rendered and bot-protected pages.<br><sub>⭐ 0 · ⬇ 1 · 🔑 API key · `Anti-bot` · `JS` · `Search` · `Markdown` · `JSON`</sub>
+- [**watch-video**](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/watch-video) - Watch a public video (YouTube, Instagram, TikTok and others) from its link through the Suprsonic API, which returns timed still pictures and the spoken words, with nothing to install.<br><sub>⭐ 0 · 🔑 API key · `JSON`</sub>
 
 <details><summary>Install</summary>
 
 ```bash
 npx skills add founden-bot/suprsonic-skills
+npx skills add founden-bot/suprsonic-skills --skill watch-video
 ```
 
 </details>

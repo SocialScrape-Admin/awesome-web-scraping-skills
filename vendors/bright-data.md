@@ -7,10 +7,10 @@ Proxies, unblocker & scraping APIs · [https://brightdata.com](https://brightdat
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [scrape](https://github.com/brightdata/skills/tree/main/skills/scrape) | Scraping APIs & Unblockers | 276 | 11.5K | 59.5 |
-| [search](https://github.com/brightdata/skills/tree/main/skills/search) | Crawling, Search & Extraction | 276 | 8.1K | 58.4 |
-| [fetch](https://github.com/brightdata/skills/tree/main/skills/fetch) | Scraping APIs & Unblockers | 276 | 569 | 50.3 |
-| [browser](https://github.com/brightdata/skills/tree/main/skills/browser) | Browser Automation | 276 | – | 30.8 |
+| [scrape](https://github.com/brightdata/skills/tree/main/skills/scrape) | Scraping APIs & Unblockers | 276 | 11.5K | 59.4 |
+| [search](https://github.com/brightdata/skills/tree/main/skills/search) | Crawling, Search & Extraction | 276 | 8.1K | 58.3 |
+| [fetch](https://github.com/brightdata/skills/tree/main/skills/fetch) | Scraping APIs & Unblockers | 276 | 569 | 50.2 |
+| [browser](https://github.com/brightdata/skills/tree/main/skills/browser) | Browser Automation | 276 | – | 30.7 |
 
 - [**scrape**](https://github.com/brightdata/skills/tree/main/skills/scrape) - Scrape structured records (profiles, products, reviews, listings) from any site through the Web Scraper API, including building new scrapers in Scraper Studio.<br><sub>⭐ 276 (+1 this week) · ⬇ 11.5K · 🔑 API key · `JSON` · `Anti-bot` · `Crawl`</sub>
 - [**search**](https://github.com/brightdata/skills/tree/main/skills/search) - Get structured results from Google, Bing, Yandex and other search engines, including AI Mode and news, shopping and maps results, via the SERP API.<br><sub>⭐ 276 (+1 this week) · ⬇ 8.1K · 🔑 API key · `Search` · `JSON`</sub>

@@ -9,7 +9,7 @@ AI scraping API · [https://scrapegraphai.com](https://scrapegraphai.com)
 |---|---|---:|---:|---:|
 | [just-scrape](https://github.com/scrapegraphai/just-scrape/tree/main/skills/just-scrape) | Scraping APIs & Unblockers | 79 | 12 | 24.7 |
 
-- [**just-scrape**](https://github.com/scrapegraphai/just-scrape/tree/main/skills/just-scrape) - Search, scrape, crawl, extract structured data and monitor pages through the ScrapeGraph AI CLI.<br><sub>⭐ 79 (+1 this week) · ⬇ 12 · 🔑 API key · `Anti-bot` · `JS` · `Crawl` · `JSON` · `Search`</sub>
+- [**just-scrape**](https://github.com/scrapegraphai/just-scrape/tree/main/skills/just-scrape) - Search, scrape, crawl, extract structured data and monitor pages through the ScrapeGraph AI CLI.<br><sub>⭐ 79 · ⬇ 12 · 🔑 API key · `Anti-bot` · `JS` · `Crawl` · `JSON` · `Search`</sub>
 
 <details><summary>Install</summary>
 

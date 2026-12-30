@@ -7,13 +7,14 @@ Crawl whole sites, search the web and turn pages into clean markdown or JSON.
 
 ## Official
 
-- [**firecrawl-crawl**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) by [Firecrawl](https://firecrawl.dev) - Bulk-extract content from a whole website or one section of it.<br><sub>⭐ 727 (+14 this week) · ⬇ 82.6K · 🔑 API key · `Crawl` · `JS` · `Markdown`</sub>
+- [**firecrawl-crawl**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) by [Firecrawl](https://firecrawl.dev) - Bulk-extract content from a whole website or one section of it.<br><sub>⭐ 727 (+12 this week) · ⬇ 82.6K · 🔑 API key · `Crawl` · `JS` · `Markdown`</sub>
 - [**tavily-search**](https://github.com/tavily-ai/skills/tree/main/skills/core/tavily-search) by [Tavily](https://tavily.com) - Web search, URL extraction, site mapping and whole-site crawling through the Tavily CLI.<br><sub>⭐ 504 · ⬇ 45.3K · 🔑 API key · `Search` · `Crawl` · `Markdown`</sub>
 - [**search**](https://github.com/brightdata/skills/tree/main/skills/search) by [Bright Data](https://brightdata.com) - Get structured results from Google, Bing, Yandex and other search engines, including AI Mode and news, shopping and maps results, via the SERP API.<br><sub>⭐ 276 (+1 this week) · ⬇ 8.1K · 🔑 API key · `Search` · `JSON`</sub>
-- [**keenable, keenable-search, keenable-fetch and more**](https://github.com/keenableai/keenable-cli/tree/main/skills) by [Keenable](https://keenable.ai) - Web search, page reading as clean markdown, cited multi-source research and docs lookup through the Keenable CLI.<br><sub>⭐ 15 (+5 this week) · ⬇ 5 · 🆓 Free · `Search` · `Markdown`</sub>
+- [**keenable, keenable-search, keenable-fetch and more**](https://github.com/keenableai/keenable-cli/tree/main/skills) by [Keenable](https://keenable.ai) - Web search, page reading as clean markdown, cited multi-source research and docs lookup through the Keenable CLI.<br><sub>⭐ 15 (+3 this week) · ⬇ 5 · 🆓 Free · `Search` · `Markdown`</sub>
 - [**scrapfly-extraction, scrapfly-crawler, scrapfly-browser and more**](https://github.com/scrapfly/skills/tree/main/skills) by [Scrapfly](https://scrapfly.io) - LLM and template extraction, whole-site crawling, cloud Playwright browsers, plus CLI and TypeScript, Go and Rust SDK skills.<br><sub>⭐ 7 (+1 this week) · 🔑 API key · `Crawl` · `JSON` · `Browser` · `SDK`</sub>
 - [**searchapi**](https://github.com/SearchApi/Agent-skills/tree/main/skills/searchapi) by [SearchApi](https://www.searchapi.io) - Get Google, Bing, YouTube, Amazon, Maps, Shopping, News and other search results through the SearchApi API (JSON) or its hosted MCP server, and fetch the HTML of any public page, with or without running its JavaScript.<br><sub>⭐ 9 · 🔑 API key · `Search` · `JSON` · `JS`</sub>
-- [**web-extract**](https://github.com/epistemedeus/x402-url-extractor/tree/master/plugins/samedaydesk-extract/skills/web-extract) by [SameDayDesk](https://agents.samedaydesk.com) - Read one to five public HTTPS pages per request as structured JSON through the pay-per-call SameDayDesk API.<br><sub>⭐ 1† · 🔑 API key · `JSON`</sub>
+- [**web-extract**](https://github.com/epistemedeus/x402-data-gateway-skills/tree/main/skills/web-extract) by [SameDayDesk](https://agents.samedaydesk.com) - Read public HTTPS pages as Markdown or structured JSON through the pay-per-call SameDayDesk API, with a small daily free allowance.<br><sub>🔑 API key · `JSON` · `Markdown`</sub>
+- [**citrel-url-to-markdown**](https://github.com/guptaprakhariitr/citrel-skills/tree/main/skills/citrel-url-to-markdown) by [Citrel Reader](https://reader.citrel.ai) - Read a public web page, PDF or JavaScript app as markdown, and report bot checks, logins and paywalls instead of getting around them.<br><sub>🆓 Free · `JS` · `Markdown`</sub>
 
 <details><summary>Install</summary>
 
@@ -24,7 +25,8 @@ npx skills add brightdata/skills --skill search
 npx skills add keenableai/keenable-cli
 npx skills add scrapfly/skills
 npx skills add searchapi/agent-skills
-npx skills add epistemedeus/x402-url-extractor --skill web-extract
+npx skills add epistemedeus/x402-data-gateway-skills --skill web-extract
+npx skills add guptaprakhariitr/citrel-skills
 ```
 
 </details>
