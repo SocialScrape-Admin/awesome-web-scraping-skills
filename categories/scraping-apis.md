@@ -19,6 +19,7 @@ Hosted APIs that fetch pages for you and deal with blocks, CAPTCHAs and JavaScri
 - [**zenrows, protected-fetch, extract, interact-browser, cost-control**](https://www.zenrows.com/agents/skills) by [ZenRows](https://www.zenrows.com) - A decision tree for picking the cheapest reliable method, anti-bot fetching, extraction to JSON or markdown, gated browser sessions and cost guardrails.<br><sub>⭐ 19 · 🔑 API key · `Anti-bot` · `JS` · `JSON` · `Browser`</sub>
 - [**suprsonic-web-data**](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/suprsonic-web-data) by [Suprsonic](https://suprsonic.ai) - Search Google (web, News, Shopping, Maps places and reviews) and turn pages into Markdown through the Suprsonic API, including JavaScript-rendered and bot-protected pages.<br><sub>⭐ 0 · ⬇ 1 · 🔑 API key · `Anti-bot` · `JS` · `Search` · `Markdown` · `JSON`</sub>
 - [**fetcher, parser, scrapy and more**](https://github.com/zytelabs/claude-webscraping-skills) by [Zyte](https://www.zyte.com) - Fetch HTML through the Zyte API with fallback, generate parsers and selectors with AI, work with Scrapy, and take screenshots.<br><sub>⭐ 6 · 🔑 API key · `Anti-bot` · `JSON` · `SDK`</sub>
+- [**scrappey**](https://github.com/pim97/scrappey-skill) by [Scrappey](https://scrappey.com) - Fetch and render pages through the Scrappey API, with browser actions, reusable sessions, proxies and JSON extraction from a schema.<br><sub>🔑 API key · `JS` · `Browser` · `JSON` · `Proxies`</sub>
 - [**@decodo/agent-skills**](https://decodo.com/agent-skills) by [Decodo](https://decodo.com) - Route web data tasks and failed fetches to the Decodo CLI, MCP server or API, returning markdown by default.<br><sub>🔑 API key · `Anti-bot` · `Proxies` · `Markdown`</sub>
 - [**Olostep skills**](https://docs.olostep.com/integrations/clawhub) by [Olostep](https://www.olostep.com) - Six core skills for scraping, crawling and batch jobs, plus a bundled MCP server.<br><sub>🔑 API key · `Crawl` · `JS`</sub>
 
@@ -37,6 +38,7 @@ npx skills add oxylabs/web-api-skills
 see https://www.zenrows.com/agents/skills
 npx skills add founden-bot/suprsonic-skills
 git clone https://github.com/zytelabs/claude-webscraping-skills ~/.claude/skills/zyte
+npx skills add pim97/scrappey-skill
 see https://decodo.com/agent-skills
 see https://docs.olostep.com/integrations/clawhub
 ```

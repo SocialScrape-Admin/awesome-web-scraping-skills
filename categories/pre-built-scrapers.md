@@ -14,6 +14,7 @@ Ready-made scrapers for popular sites (Amazon, LinkedIn, Google Maps, TikTok…)
 - [**piloterr-website-capture, piloterr-web-search and more**](https://github.com/piloterr/skills/tree/main/skills) by [Piloterr](https://www.piloterr.com) - Company, people, job, product, real estate and social profile lookups on popular sites, plus web search, crawling, screenshots and unlocking of public pages through the Piloterr API.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Anti-bot` · `Search` · `Crawl`</sub>
 - [**brand-mention-scan, creator-vetting, subreddit-research and more**](https://github.com/shivanshmehendiratta/groundsocial-skills) by [Groundsocial](https://groundsocial.dev) - Research skills (brand mentions, competitor audits, creator vetting, subreddit research, TikTok trends, comment mining, YouTube transcripts) on public data through the Groundsocial API or MCP server.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Search`</sub>
 - [**social-listening-research, video-transcript-research, competitor-ad-intelligence, feedmcp**](https://github.com/FeedMCP/skills) by [FeedMCP](https://feedmcp.com) - Read public posts, comments, video transcripts and ad libraries from social platforms through the FeedMCP API or MCP server, with a spending cap on each call.<br><sub>🔑 API key · `JSON` · `Search`</sub>
+- [**social-media-api, tiktok-api, instagram-api and more**](https://github.com/nikhonit/social-media-api-skills) by [ScraperSocial](https://scrapersocial.com) - Look up public profiles, posts, comments, search results and video transcripts on TikTok, Instagram, LinkedIn, X and other social platforms through the ScraperSocial API.<br><sub>🔑 API key · `JSON`</sub>
 - [**handlehaul**](https://github.com/handlehaul/handlehaul-skill/tree/main/handlehaul) by [HandleHaul](https://handlehaul.com) - Fetch public social media data through the HandleHaul API or MCP server for creator research, comment analysis and video transcripts.<br><sub>🔑 API key · `JSON` · `Search`</sub>
 - [**scrapingrabbit**](https://github.com/scrapingrabbit/scrapingrabbit-skills/tree/main/skills/scrapingrabbit) by [ScrapingRabbit](https://scrapingrabbit.com) - Fetch YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data as JSON through the ScrapingRabbit API.<br><sub>🔑 API key · `JSON` · `Search`</sub>
 
@@ -27,6 +28,7 @@ npx skills add Aurelix-Solutions-Hub/aurelix-skills
 npx skills add piloterr/skills --all
 npx skills add shivanshmehendiratta/groundsocial-skills
 npx skills add FeedMCP/skills
+npx skills add nikhonit/social-media-api-skills
 npx skills add handlehaul/handlehaul-skill
 npx skills add scrapingrabbit/scrapingrabbit-skills
 ```

@@ -7,7 +7,7 @@
 
 **A curated, auto-ranked list of [Agent Skills](https://agentskills.io) that teach Claude Code, Cursor, Codex and other AI agents to scrape the web.**
 
-![Skills](https://img.shields.io/badge/skills-77-2563eb) ![Vendors](https://img.shields.io/badge/official%20vendors-49-16a34a) ![Free](https://img.shields.io/badge/free%20%2F%20open%20source-22-f59e0b) ![Updated](https://img.shields.io/badge/updated-2026--12--29-6b7280) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills/blob/main/CONTRIBUTING.md)
+![Skills](https://img.shields.io/badge/skills-79-2563eb) ![Vendors](https://img.shields.io/badge/official%20vendors-51-16a34a) ![Free](https://img.shields.io/badge/free%20%2F%20open%20source-22-f59e0b) ![Updated](https://img.shields.io/badge/updated-2026--12--29-6b7280) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills/blob/main/CONTRIBUTING.md)
 
 <sub>Stats refreshed daily · Ranked by GitHub stars + installs · Curated by <a href="https://www.reddit.com/r/WebScrapingInsider/">The Web Scraping Insider</a></sub>
 
@@ -725,6 +725,20 @@ npm install -g scrapeless-scraping-browser
 
 </details>
 
+### ScraperSocial
+
+<sub>Social media data API · [scrapersocial.com](https://scrapersocial.com) · [all ScraperSocial skills](vendors/scrapersocial.md)</sub>
+
+- [**social-media-api, tiktok-api, instagram-api and more**](https://github.com/nikhonit/social-media-api-skills) - Look up public profiles, posts, comments, search results and video transcripts on TikTok, Instagram, LinkedIn, X and other social platforms through the ScraperSocial API.<br><sub>🔑 API key · `JSON`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add nikhonit/social-media-api-skills
+```
+
+</details>
+
 ### ScrapingRabbit
 
 <sub>Web data API · [scrapingrabbit.com](https://scrapingrabbit.com) · [all ScrapingRabbit skills](vendors/scrapingrabbit.md)</sub>
@@ -735,6 +749,20 @@ npm install -g scrapeless-scraping-browser
 
 ```bash
 npx skills add scrapingrabbit/scrapingrabbit-skills
+```
+
+</details>
+
+### Scrappey
+
+<sub>Scraping API · [scrappey.com](https://scrappey.com) · [all Scrappey skills](vendors/scrappey.md)</sub>
+
+- [**scrappey**](https://github.com/pim97/scrappey-skill) - Fetch and render pages through the Scrappey API, with browser actions, reusable sessions, proxies and JSON extraction from a schema.<br><sub>🔑 API key · `JS` · `Browser` · `JSON` · `Proxies`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add pim97/scrappey-skill
 ```
 
 </details>
@@ -892,9 +920,11 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 | [brand-mention-scan](https://github.com/shivanshmehendiratta/groundsocial-skills) | Groundsocial |  |  |  |  | ✅ | ✅ |  |  |  |
 | [ebay-data](https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data) | SoldFetch |  |  |  |  | ✅ |  |  |  |  |
 | [social-listening-research](https://github.com/FeedMCP/skills) | FeedMCP |  |  |  |  | ✅ | ✅ |  |  |  |
+| [scrappey](https://github.com/pim97/scrappey-skill) | Scrappey |  | ✅ | ✅ |  | ✅ |  | ✅ |  |  |
 | [@decodo/agent-skills](https://decodo.com/agent-skills) | Decodo | ✅ |  |  |  |  |  | ✅ | ✅ |  |
 | [Olostep skills](https://docs.olostep.com/integrations/clawhub) | Olostep |  | ✅ |  | ✅ |  |  |  |  |  |
 | [scrapeless-scraping-browser](https://ai.scrapeless.com/en/blog/scrapeless-ai-agent-install) | Scrapeless | ✅ |  | ✅ |  |  |  |  |  |  |
+| [social-media-api](https://github.com/nikhonit/social-media-api-skills) | ScraperSocial |  |  |  |  | ✅ |  |  |  |  |
 | [web-extract](https://github.com/epistemedeus/x402-data-gateway-skills/tree/main/skills/web-extract) | SameDayDesk |  |  |  |  | ✅ |  |  | ✅ |  |
 | [youtube-transcript](https://github.com/Plainprobe/plainprobe-skills/tree/main/skills/youtube-transcript) | Plainprobe |  |  |  |  | ✅ |  |  |  |  |
 | [citrel-url-to-markdown](https://github.com/guptaprakhariitr/citrel-skills/tree/main/skills/citrel-url-to-markdown) | Citrel Reader |  | ✅ |  |  |  |  |  | ✅ | ✅ |
@@ -912,11 +942,11 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 
 ## Browse by category
 
-- [🛡️ Scraping APIs & Unblockers](categories/scraping-apis.md) (15) - Hosted APIs that fetch pages for you and deal with blocks, CAPTCHAs and JavaScript.
+- [🛡️ Scraping APIs & Unblockers](categories/scraping-apis.md) (16) - Hosted APIs that fetch pages for you and deal with blocks, CAPTCHAs and JavaScript.
 - [🌐 Browser Automation](categories/browser-automation.md) (16) - Let the agent drive a real (local or cloud) browser to click, scroll, log in and extract.
 - [🕸️ Crawling, Search & Extraction](categories/crawling-search.md) (10) - Crawl whole sites, search the web and turn pages into clean markdown or JSON.
 - [🔀 Proxies](categories/proxies.md) (1) - Configure proxy pools, geo-targeting and rotation correctly.
-- [📦 Pre-built Scrapers & Data Feeds](categories/pre-built-scrapers.md) (9) - Ready-made scrapers for popular sites (Amazon, LinkedIn, Google Maps, TikTok…).
+- [📦 Pre-built Scrapers & Data Feeds](categories/pre-built-scrapers.md) (10) - Ready-made scrapers for popular sites (Amazon, LinkedIn, Google Maps, TikTok…).
 - [🛠️ Scraper Building & SDKs](categories/scraper-building.md) (5) - Skills that help the agent write, deploy and maintain scraper code.
 - [🧩 Open-Source Libraries](categories/open-source.md) (4) - Skills for free, self-hosted scraping libraries. No API key needed.
 - [📚 General Scraping Guides](categories/guides.md) (6) - Community skills that teach scraping techniques and best practices.
