@@ -162,3 +162,7 @@
   name: FetchX
   site: https://fetchx.ai
   kind: Web scraping API and crawler builder
+- id: bowmark
+  name: Bowmark
+  site: https://bowmark.ai
+  kind: Typed functions for live websites
