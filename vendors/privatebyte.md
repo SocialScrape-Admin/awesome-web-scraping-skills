@@ -7,9 +7,9 @@ Structured web data API and proxy infrastructure · [https://privatebyte.com/dat
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [web-scraping-api](https://github.com/privatebyte-com/skills/tree/main/skills/web-scraping-api) | Pre-built Scrapers & Data Feeds | – | – | 0.0 |
+| [web-scraping-api](https://github.com/privatebyte-com/skills/tree/main/skills/web-scraping-api) | Pre-built Scrapers & Data Feeds | 0 | – | 9.7 |
 
-- [**web-scraping-api**](https://github.com/privatebyte-com/skills/tree/main/skills/web-scraping-api) - Fetch structured JSON from public social, e-commerce, maps, jobs, finance, and web pages via the PrivateByte Data API.<br><sub>🔑 API key · `JSON` · `Search` · `Markdown` · `SDK`</sub>
+- [**web-scraping-api**](https://github.com/privatebyte-com/skills/tree/main/skills/web-scraping-api) - Fetch structured JSON from public social, e-commerce, maps, jobs, finance, and web pages via the PrivateByte Data API.<br><sub>⭐ 0† · 🔑 API key · `JSON` · `Search` · `Markdown` · `SDK`</sub>
 
 <details><summary>Install</summary>
 

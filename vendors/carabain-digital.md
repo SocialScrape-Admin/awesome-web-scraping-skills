@@ -7,9 +7,9 @@ Pre-built scrapers on Apify · [https://apify.com/carabain-digital](https://apif
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [thumbtack-reviews, autoscout24-listings, airbnb-listings and more](https://github.com/carabain-digital/apify-agent-skills/tree/main/skills) | Pre-built Scrapers & Data Feeds | – | – | 0.0 |
+| [thumbtack-reviews, autoscout24-listings, airbnb-listings and more](https://github.com/carabain-digital/apify-agent-skills/tree/main/skills) | Pre-built Scrapers & Data Feeds | 1 | – | 12.5 |
 
-- [**thumbtack-reviews, autoscout24-listings, airbnb-listings and more**](https://github.com/carabain-digital/apify-agent-skills/tree/main/skills) - Collect customer reviews, car and real estate listings, job postings and other public data through Carabain Digital's Actors on Apify.<br><sub>🔑 API key · `JSON`</sub>
+- [**thumbtack-reviews, autoscout24-listings, airbnb-listings and more**](https://github.com/carabain-digital/apify-agent-skills/tree/main/skills) - Collect customer reviews, car and real estate listings, job postings and other public data through Carabain Digital's Actors on Apify.<br><sub>⭐ 1 · 🔑 API key · `JSON`</sub>
 
 <details><summary>Install</summary>
 

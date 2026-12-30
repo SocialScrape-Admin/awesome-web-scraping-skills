@@ -7,9 +7,9 @@ Typed functions for live websites · [https://bowmark.ai](https://bowmark.ai)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [bowmark](https://github.com/bowmark-ai/skill/tree/main/bowmark) | Browser Automation | – | – | 0.0 |
+| [bowmark](https://github.com/bowmark-ai/skill/tree/main/bowmark) | Browser Automation | 1 | 7 | 19.0 |
 
-- [**bowmark**](https://github.com/bowmark-ai/skill/tree/main/bowmark) - Run typed functions on live websites to search, check prices and stock, and pull data behind forms or logins.<br><sub>🔑 API key · `JS` · `JSON` · `Search`</sub>
+- [**bowmark**](https://github.com/bowmark-ai/skill/tree/main/bowmark) - Run typed functions on live websites to search, check prices and stock, and pull data behind forms or logins.<br><sub>⭐ 1 · ⬇ 7 · 🔑 API key · `JS` · `JSON` · `Search`</sub>
 
 <details><summary>Install</summary>
 

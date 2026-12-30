@@ -7,9 +7,9 @@ Open-source Go web scraper CLI and library · [https://magpiescraper.com](https:
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [magpie](https://github.com/motherlodelab/magpie/tree/master/skill) | Crawling, Search & Extraction | – | – | 0.0 |
+| [magpie](https://github.com/motherlodelab/magpie/tree/master/skill) | Crawling, Search & Extraction | 0 | – | 10.0 |
 
-- [**magpie**](https://github.com/motherlodelab/magpie/tree/master/skill) - Fetch any page, crawl sites and extract schema-driven JSON or clean markdown from the command line.<br><sub>🆓 Free · `Crawl` · `JSON` · `Markdown` · `Search` · `Anti-bot`</sub>
+- [**magpie**](https://github.com/motherlodelab/magpie/tree/master/skill) - Fetch any page, crawl sites and extract schema-driven JSON or clean markdown from the command line.<br><sub>⭐ 0 · 🆓 Free · `Crawl` · `JSON` · `Markdown` · `Search` · `Anti-bot`</sub>
 
 <details><summary>Install</summary>
 

@@ -7,9 +7,9 @@ Scraping API · [https://scrappey.com](https://scrappey.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [scrappey](https://github.com/pim97/scrappey-skill) | Scraping APIs & Unblockers | – | – | 0.0 |
+| [scrappey](https://github.com/pim97/scrappey-skill) | Scraping APIs & Unblockers | 0 | – | 0.0 |
 
-- [**scrappey**](https://github.com/pim97/scrappey-skill) - Fetch and render pages through the Scrappey API, with browser actions, reusable sessions, proxies and JSON extraction from a schema.<br><sub>🔑 API key · `JS` · `Browser` · `JSON` · `Proxies`</sub>
+- [**scrappey**](https://github.com/pim97/scrappey-skill) - Fetch and render pages through the Scrappey API, with browser actions, reusable sessions, proxies and JSON extraction from a schema.<br><sub>⭐ 0 · 🔑 API key · `JS` · `Browser` · `JSON` · `Proxies`</sub>
 
 <details><summary>Install</summary>
 

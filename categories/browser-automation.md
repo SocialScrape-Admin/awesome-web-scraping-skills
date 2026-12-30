@@ -7,20 +7,20 @@ Let the agent drive a real (local or cloud) browser to click, scroll, log in and
 
 ## Official
 
-- [**agent-browser**](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) by [Vercel Labs](https://github.com/vercel-labs/agent-browser) - Fast Rust CLI for browser automation over CDP, using accessibility-tree refs. Includes derive-client, which turns recorded traffic into an API client.<br><sub>⭐ 57K (+292 this week) · ⬇ 2.3M · 🆓 Free · `Browser` · `JS`</sub>
-- [**playwright-cli**](https://github.com/microsoft/playwright-cli/tree/main/skills/playwright-cli) by [Microsoft](https://playwright.dev) - Drive a browser with Playwright CLI commands for navigation, forms, screenshots and data extraction.<br><sub>⭐ 16.3K (+107 this week) · ⬇ 253.3K · 🆓 Free · `Browser` · `JS`</sub>
-- [**browser, fetch, functions and more**](https://github.com/browserbase/skills/tree/main/skills) by [Browserbase](https://www.browserbase.com) - Automate cloud browsers with the browse CLI, fetch pages through the Fetch API, and deploy browser automations as serverless functions.<br><sub>⭐ 3.8K (+6 this week) · ⬇ 6.2K · 🔑 API key · `Browser` · `JS` · `Anti-bot`</sub>
+- [**agent-browser**](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) by [Vercel Labs](https://github.com/vercel-labs/agent-browser) - Fast Rust CLI for browser automation over CDP, using accessibility-tree refs. Includes derive-client, which turns recorded traffic into an API client.<br><sub>⭐ 57.1K (+345 this week) · ⬇ 2.3M · 🆓 Free · `Browser` · `JS`</sub>
+- [**playwright-cli**](https://github.com/microsoft/playwright-cli/tree/main/skills/playwright-cli) by [Microsoft](https://playwright.dev) - Drive a browser with Playwright CLI commands for navigation, forms, screenshots and data extraction.<br><sub>⭐ 16.3K (+124 this week) · ⬇ 253.9K · 🆓 Free · `Browser` · `JS`</sub>
+- [**browser, fetch, functions and more**](https://github.com/browserbase/skills/tree/main/skills) by [Browserbase](https://www.browserbase.com) - Automate cloud browsers with the browse CLI, fetch pages through the Fetch API, and deploy browser automations as serverless functions.<br><sub>⭐ 3.8K (+6 this week) · ⬇ 6.3K · 🔑 API key · `Browser` · `JS` · `Anti-bot`</sub>
 - [**use-tinyfish**](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish) by [TinyFish](https://www.tinyfish.ai) - Search the web, fetch URLs as markdown, and run a web agent that clicks, fills forms and returns JSON, through the TinyFish CLI.<br><sub>⭐ 2.4K† (+1 this week) · ⬇ 4.1K · 🔑 API key · `Search` · `JS` · `Markdown` · `Browser` · `JSON`</sub>
-- [**browser-use skills**](https://docs.browser-use.com/open-source/examples/skills/overview) by [Browser Use](https://browser-use.com) - Skill bundles that teach coding agents to use the Browser Use agent framework.<br><sub>⭐ 124.6K (+455 this week) · 🆓 Free · `Browser`</sub>
+- [**browser-use skills**](https://docs.browser-use.com/open-source/examples/skills/overview) by [Browser Use](https://browser-use.com) - Skill bundles that teach coding agents to use the Browser Use agent framework.<br><sub>⭐ 124.7K (+510 this week) · 🆓 Free · `Browser`</sub>
 - [**steel-browser, steel-developer and more**](https://github.com/steel-dev/skills) by [Steel](https://steel.dev) - Live cloud browser sessions for scraping, clicking, filling forms, screenshots and PDFs, plus build and debugging skills.<br><sub>⭐ 6 · ⬇ 1.1K · 🔑 API key · `Browser` · `JS`</sub>
 - [**browser**](https://github.com/brightdata/skills/tree/main/skills/browser) by [Bright Data](https://brightdata.com) - Move Playwright, Puppeteer or Selenium scripts that get blocked locally onto Bright Data's cloud Browser API over CDP.<br><sub>⭐ 276 (+1 this week) · 🔑 API key · `Browser` · `Anti-bot` · `Proxies`</sub>
-- [**diting**](https://github.com/yinnho/diting/blob/main/SKILL.md) by [Diting](https://diting.aginx.net) - Read JavaScript-rendered pages as Markdown, search the web and click through sites with a self-hosted browser engine that runs without Chromium.<br><sub>⭐ 29 (+3 this week) · ⬇ 3 · 🆓 Free · `Browser` · `JS` · `Markdown` · `Search` · `JSON`</sub>
+- [**diting**](https://github.com/yinnho/diting/blob/main/SKILL.md) by [Diting](https://diting.aginx.net) - Read JavaScript-rendered pages as Markdown, search the web and click through sites with a self-hosted browser engine that runs without Chromium.<br><sub>⭐ 30 (+4 this week) · ⬇ 3 · 🆓 Free · `Browser` · `JS` · `Markdown` · `Search` · `JSON`</sub>
+- [**bowmark**](https://github.com/bowmark-ai/skill/tree/main/bowmark) by [Bowmark](https://bowmark.ai) - Run typed functions on live websites to search, check prices and stock, and pull data behind forms or logins.<br><sub>⭐ 1 · ⬇ 7 · 🔑 API key · `JS` · `JSON` · `Search`</sub>
+- [**staticbox**](https://github.com/staticbox-co/staticbox/tree/main/skills/staticbox) by [StaticBox](https://staticbox.co) - Drive a hosted Chrome that keeps its tabs and sign-ins between sessions, to open pages, read text, fill in forms and take screenshots.<br><sub>⭐ 2 · 🔑 API key · `Browser` · `JS`</sub>
 - [**adscrawl-browser**](https://github.com/AdsCrawl/skills/tree/main/skills) by [AdsCrawl](https://www.adscrawl.net) - Read rendered pages, extract JSON, capture PNG screenshots, or automate temporary and saved AdsCrawl browsers through CDP.<br><sub>⭐ 2 · 🔑 API key · `Browser` · `JS` · `JSON` · `Markdown`</sub>
+- [**tabgecko-browser**](https://github.com/Sucukdeluxe/tabgecko-mcp) by [TabGecko](https://tabgecko.com) - Control isolated Chromium and Firefox browser profiles, per-profile proxies, cookies, DevTools, and page actions through TabGecko MCP or CLI.<br><sub>⭐ 0 · 🔑 API key · `Anti-bot` · `Browser` · `JS` · `Markdown` · `Proxies`</sub>
+- [**gripui-cli**](https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui) by [DOSAYGO](https://gripui.com/docs) - Drive your own local Chrome or Firefox through page snapshots and numbered action refs, reusing signed-in sessions and handing CAPTCHAs and MFA to a person.<br><sub>⭐ 0 · 🔑 API key · `Browser`</sub>
 - [**scrapeless-scraping-browser**](https://ai.scrapeless.com/en/blog/scrapeless-ai-agent-install) by [Scrapeless](https://www.scrapeless.com) - Drive the Scrapeless anti-detect cloud browser from the agent.<br><sub>🔑 API key · `Browser` · `Anti-bot`</sub>
-- [**gripui-cli**](https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui) by [DOSAYGO](https://gripui.com/docs) - Drive your own local Chrome or Firefox through page snapshots and numbered action refs, reusing signed-in sessions and handing CAPTCHAs and MFA to a person.<br><sub>🔑 API key · `Browser`</sub>
-- [**staticbox**](https://github.com/staticbox-co/staticbox/tree/main/skills/staticbox) by [StaticBox](https://staticbox.co) - Drive a hosted Chrome that keeps its tabs and sign-ins between sessions, to open pages, read text, fill in forms and take screenshots.<br><sub>🔑 API key · `Browser` · `JS`</sub>
-- [**tabgecko-browser**](https://github.com/Sucukdeluxe/tabgecko-mcp) by [TabGecko](https://tabgecko.com) - Control isolated Chromium and Firefox browser profiles, per-profile proxies, cookies, DevTools, and page actions through TabGecko MCP or CLI.<br><sub>🔑 API key · `Anti-bot` · `Browser` · `JS` · `Markdown` · `Proxies`</sub>
-- [**bowmark**](https://github.com/bowmark-ai/skill/tree/main/bowmark) by [Bowmark](https://bowmark.ai) - Run typed functions on live websites to search, check prices and stock, and pull data behind forms or logins.<br><sub>🔑 API key · `JS` · `JSON` · `Search`</sub>
 
 <details><summary>Install</summary>
 
@@ -33,20 +33,20 @@ npx skills add https://github.com/browser-use/browser-use
 npx skills add steel-dev/skills
 npx skills add brightdata/skills --skill browser
 npx skills add yinnho/diting
-npx skills add AdsCrawl/skills
-npm install -g scrapeless-scraping-browser
-npx skills add DO-SAY-GO/grip-plugin --skill gripui-cli
-npx skills add staticbox-co/staticbox --skill staticbox
-npx skills add Sucukdeluxe/tabgecko-mcp --skill tabgecko-browser
 npx skills add bowmark-ai/skill --skill bowmark
+npx skills add staticbox-co/staticbox --skill staticbox
+npx skills add AdsCrawl/skills
+npx skills add Sucukdeluxe/tabgecko-mcp --skill tabgecko-browser
+npx skills add DO-SAY-GO/grip-plugin --skill gripui-cli
+npm install -g scrapeless-scraping-browser
 ```
 
 </details>
 
 ## Community
 
-- [**playwright-skill**](https://github.com/lackeyjb/playwright-skill/tree/main/skills/playwright-skill) by [@lackeyjb](https://github.com/lackeyjb) - Let Claude write and run Playwright scripts for browser automation, testing, screenshots and login flows.<br><sub>⭐ 3.4K (+11 this week) · 🆓 Free · `Browser` · `JS`</sub>
-- [**browserwing**](https://github.com/browserwing/browserwing/tree/main/skills/browserwing) by [@browserwing](https://github.com/browserwing) - Browser automation CLI with 78 built-in site scripts for turning pages into structured data, plus navigation, forms and screenshots.<br><sub>⭐ 1.4K · 🆓 Free · `Browser` · `JSON`</sub>
+- [**playwright-skill**](https://github.com/lackeyjb/playwright-skill/tree/main/skills/playwright-skill) by [@lackeyjb](https://github.com/lackeyjb) - Let Claude write and run Playwright scripts for browser automation, testing, screenshots and login flows.<br><sub>⭐ 3.4K (+12 this week) · 🆓 Free · `Browser` · `JS`</sub>
+- [**browserwing**](https://github.com/browserwing/browserwing/tree/main/skills/browserwing) by [@browserwing](https://github.com/browserwing) - Browser automation CLI with 78 built-in site scripts for turning pages into structured data, plus navigation, forms and screenshots.<br><sub>⭐ 1.4K (+1 this week) · 🆓 Free · `Browser` · `JSON`</sub>
 - [**web-scraping**](https://github.com/DNYoussef/context-cascade/tree/main/skills/tooling/web-scraping) by [@DNYoussef](https://github.com/DNYoussef) - Read-only plan-read-transform extraction through Claude in Chrome.<br><sub>⭐ 34† · 🆓 Free · `Browser`</sub>
 
 <details><summary>Install</summary>

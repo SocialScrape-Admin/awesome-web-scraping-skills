@@ -7,9 +7,9 @@ Hosted web extraction API · [https://agents.samedaydesk.com](https://agents.sam
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [web-extract](https://github.com/epistemedeus/x402-data-gateway-skills/tree/main/skills/web-extract) | Crawling, Search & Extraction | – | – | 0.0 |
+| [web-extract](https://github.com/epistemedeus/x402-data-gateway-skills/tree/main/skills/web-extract) | Crawling, Search & Extraction | 0 | – | 9.0 |
 
-- [**web-extract**](https://github.com/epistemedeus/x402-data-gateway-skills/tree/main/skills/web-extract) - Read public HTTPS pages as Markdown or structured JSON through the pay-per-call SameDayDesk API, with a small daily free allowance.<br><sub>🔑 API key · `JSON` · `Markdown`</sub>
+- [**web-extract**](https://github.com/epistemedeus/x402-data-gateway-skills/tree/main/skills/web-extract) - Read public HTTPS pages as Markdown or structured JSON through the pay-per-call SameDayDesk API, with a small daily free allowance.<br><sub>⭐ 0† · 🔑 API key · `JSON` · `Markdown`</sub>
 
 <details><summary>Install</summary>
 
