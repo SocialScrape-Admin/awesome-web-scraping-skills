@@ -250,3 +250,7 @@
   name: UpvotePulse
   site: https://upvotepulse.com/
   kind: Read-only Reddit public data & monitoring API
+- id: bowmark
+  name: Bowmark
+  site: https://bowmark.ai
+  kind: Typed functions for live websites

@@ -1281,3 +1281,17 @@
   install: npx skills add upvotepulse/upvotepulse-mcp --skill reddit-thread-research
   skills_sh: upvotepulse/upvotepulse-mcp/reddit-thread-research
   added: 2026-12-29
+
+- id: bowmark
+  name: bowmark
+  vendor: bowmark
+  type: official-vendor
+  category: browser-automation
+  repo: bowmark-ai/skill
+  url: https://github.com/bowmark-ai/skill/tree/main/bowmark
+  description: Run typed functions on live websites to search, check prices and stock, and pull data behind forms or logins.
+  paid_api: true
+  capabilities: [js-rendering, structured-extraction, search]
+  install: npx skills add bowmark-ai/skill --skill bowmark
+  skills_sh: bowmark-ai/skill/bowmark
+  added: 2026-12-30
