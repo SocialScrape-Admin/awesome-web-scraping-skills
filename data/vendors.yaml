@@ -242,3 +242,7 @@
   name: FuelMyAgent
   site: https://fuelmyagent.com
   kind: Pre-built scrapers on Apify
+- id: replynodes
+  name: ReplyNodes
+  site: https://replynodes.com
+  kind: Web data API and MCP server for AI agents

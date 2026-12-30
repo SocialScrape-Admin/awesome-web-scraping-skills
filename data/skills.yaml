@@ -1253,3 +1253,17 @@
   install: npx skills add fieldgridapi/fieldgrid-mcp --skill fieldgrid-web-data
   skills_sh: fieldgridapi/fieldgrid-mcp/fieldgrid-web-data
   added: 2026-12-28
+
+- id: replynodes-url-to-markdown
+  name: url-to-markdown
+  vendor: replynodes
+  type: official-vendor
+  category: scraping-apis
+  repo: replynodes/replynodes-agent-skills
+  url: https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown
+  catalog: true
+  description: Fetch a public web page as clean Markdown for LLM context through the keyless ReplyNodes Markdown endpoint.
+  paid_api: false
+  capabilities: [markdown-output]
+  install: npx skills add replynodes/replynodes-agent-skills
+  added: 2026-12-29
