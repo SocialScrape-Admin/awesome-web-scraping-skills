@@ -7,7 +7,7 @@
 
 **A curated, auto-ranked list of [Agent Skills](https://agentskills.io) that teach Claude Code, Cursor, Codex and other AI agents to scrape the web.**
 
-![Skills](https://img.shields.io/badge/skills-76-2563eb) ![Vendors](https://img.shields.io/badge/official%20vendors-48-16a34a) ![Free](https://img.shields.io/badge/free%20%2F%20open%20source-22-f59e0b) ![Updated](https://img.shields.io/badge/updated-2026--12--29-6b7280) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills/blob/main/CONTRIBUTING.md)
+![Skills](https://img.shields.io/badge/skills-77-2563eb) ![Vendors](https://img.shields.io/badge/official%20vendors-49-16a34a) ![Free](https://img.shields.io/badge/free%20%2F%20open%20source-22-f59e0b) ![Updated](https://img.shields.io/badge/updated-2026--12--29-6b7280) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills/blob/main/CONTRIBUTING.md)
 
 <sub>Stats refreshed daily · Ranked by GitHub stars + installs · Curated by <a href="https://www.reddit.com/r/WebScrapingInsider/">The Web Scraping Insider</a></sub>
 
@@ -641,6 +641,20 @@ npx skills add DO-SAY-GO/grip-plugin --skill gripui-cli
 
 </details>
 
+### FeedMCP
+
+<sub>Social data API · [feedmcp.com](https://feedmcp.com) · [all FeedMCP skills](vendors/feedmcp.md)</sub>
+
+- [**social-listening-research, video-transcript-research, competitor-ad-intelligence, feedmcp**](https://github.com/FeedMCP/skills) - Read public posts, comments, video transcripts and ad libraries from social platforms through the FeedMCP API or MCP server, with a spending cap on each call.<br><sub>🔑 API key · `JSON` · `Search`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add FeedMCP/skills
+```
+
+</details>
+
 ### HandleHaul
 
 <sub>Social media data API · [handlehaul.com](https://handlehaul.com) · [all HandleHaul skills](vendors/handlehaul.md)</sub>
@@ -877,6 +891,7 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 | [fetcher](https://github.com/zytelabs/claude-webscraping-skills) | Zyte | ✅ |  |  |  | ✅ |  |  |  |  |
 | [brand-mention-scan](https://github.com/shivanshmehendiratta/groundsocial-skills) | Groundsocial |  |  |  |  | ✅ | ✅ |  |  |  |
 | [ebay-data](https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data) | SoldFetch |  |  |  |  | ✅ |  |  |  |  |
+| [social-listening-research](https://github.com/FeedMCP/skills) | FeedMCP |  |  |  |  | ✅ | ✅ |  |  |  |
 | [@decodo/agent-skills](https://decodo.com/agent-skills) | Decodo | ✅ |  |  |  |  |  | ✅ | ✅ |  |
 | [Olostep skills](https://docs.olostep.com/integrations/clawhub) | Olostep |  | ✅ |  | ✅ |  |  |  |  |  |
 | [scrapeless-scraping-browser](https://ai.scrapeless.com/en/blog/scrapeless-ai-agent-install) | Scrapeless | ✅ |  | ✅ |  |  |  |  |  |  |
@@ -901,7 +916,7 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 - [🌐 Browser Automation](categories/browser-automation.md) (16) - Let the agent drive a real (local or cloud) browser to click, scroll, log in and extract.
 - [🕸️ Crawling, Search & Extraction](categories/crawling-search.md) (10) - Crawl whole sites, search the web and turn pages into clean markdown or JSON.
 - [🔀 Proxies](categories/proxies.md) (1) - Configure proxy pools, geo-targeting and rotation correctly.
-- [📦 Pre-built Scrapers & Data Feeds](categories/pre-built-scrapers.md) (8) - Ready-made scrapers for popular sites (Amazon, LinkedIn, Google Maps, TikTok…).
+- [📦 Pre-built Scrapers & Data Feeds](categories/pre-built-scrapers.md) (9) - Ready-made scrapers for popular sites (Amazon, LinkedIn, Google Maps, TikTok…).
 - [🛠️ Scraper Building & SDKs](categories/scraper-building.md) (5) - Skills that help the agent write, deploy and maintain scraper code.
 - [🧩 Open-Source Libraries](categories/open-source.md) (4) - Skills for free, self-hosted scraping libraries. No API key needed.
 - [📚 General Scraping Guides](categories/guides.md) (6) - Community skills that teach scraping techniques and best practices.
