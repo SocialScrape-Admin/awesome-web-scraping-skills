@@ -238,3 +238,7 @@
   name: FieldGrid
   site: https://fieldgrid-mcp.pages.dev
   kind: Public web data MCP server and REST API
+- id: fuelmyagent
+  name: FuelMyAgent
+  site: https://fuelmyagent.com
+  kind: Pre-built scrapers on Apify
