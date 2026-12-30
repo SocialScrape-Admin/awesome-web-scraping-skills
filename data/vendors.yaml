@@ -230,3 +230,7 @@
   name: Magpie
   site: https://magpiescraper.com
   kind: Open-source Go web scraper CLI and library
+- id: ping-network
+  name: Ping Network
+  site: https://pingnetwork.io
+  kind: Scraping API & residential proxies
