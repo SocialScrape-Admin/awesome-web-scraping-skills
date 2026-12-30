@@ -1157,3 +1157,16 @@
   capabilities: [proxies, sdk-guides]
   install: npx skills add proxy-monster/docs
   added: 2026-12-27
+
+# --------------------------------------------------------------------------- id: magpie
+  name: magpie
+  vendor: motherlodelab
+  type: official-tool
+  category: crawling-search
+  repo: motherlodelab/magpie
+  url: https://github.com/motherlodelab/magpie/tree/master/skill
+  description: Fetch any page, crawl sites and extract schema-driven JSON or clean markdown from the command line.
+  paid_api: false
+  capabilities: [crawling, structured-extraction, markdown-output, search, anti-bot]
+  install: npx skills add motherlodelab/magpie
+  added: 2026-12-28
