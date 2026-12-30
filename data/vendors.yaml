@@ -214,3 +214,59 @@
   name: TabGecko
   site: https://tabgecko.com
   kind: Anti-detect browser with MCP & RPA
+- id: privatebyte
+  name: PrivateByte
+  site: https://privatebyte.com/data
+  kind: Structured web data API and proxy infrastructure
+- id: webcrawl
+  name: Webcrawl
+  site: https://webcrawl.app
+  kind: Open-source web search, scrape, map and crawl
+- id: proxy-monster
+  name: proxy.monster
+  site: https://proxy.monster
+  kind: Proxies
+- id: motherlodelab
+  name: Magpie
+  site: https://magpiescraper.com
+  kind: Open-source Go web scraper CLI and library
+- id: ping-network
+  name: Ping Network
+  site: https://pingnetwork.io
+  kind: Scraping API & residential proxies
+- id: fieldgrid
+  name: FieldGrid
+  site: https://fieldgrid-mcp.pages.dev
+  kind: Public web data MCP server and REST API
+- id: fuelmyagent
+  name: FuelMyAgent
+  site: https://fuelmyagent.com
+  kind: Pre-built scrapers on Apify
+- id: replynodes
+  name: ReplyNodes
+  site: https://replynodes.com
+  kind: Web data API and MCP server for AI agents
+- id: upvotepulse
+  name: UpvotePulse
+  site: https://upvotepulse.com/
+  kind: Read-only Reddit public data & monitoring API
+- id: bowmark
+  name: Bowmark
+  site: https://bowmark.ai
+  kind: Typed functions for live websites
+- id: socialfetch
+  name: Social Fetch
+  site: https://www.socialfetch.dev
+  kind: Social media data API and hosted MCP server
+- id: insightsocial
+  name: InsightSocial
+  site: https://www.insightsocial.app
+  kind: Social media data API
+- id: carabain-digital
+  name: Carabain Digital
+  site: https://apify.com/carabain-digital
+  kind: Pre-built scrapers on Apify
+- id: wayfern
+  name: Wayfern
+  site: https://wayfern.com
+  kind: Hosted browser & scraping API

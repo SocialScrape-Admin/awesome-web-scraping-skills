@@ -547,6 +547,34 @@
   install: npx skills add everyinfra/everyinfra-agent-plugins --skill everyinfra
   added: 2026-12-16
 
+- id: ping-network-scrape-web-page
+  name: scrape-web-page, web-pages-to-csv, compare-page-by-country
+  vendor: ping-network
+  type: official-vendor
+  category: scraping-apis
+  repo: ping-network/web-scraping-skills
+  url: https://github.com/ping-network/web-scraping-skills/tree/main/skills
+  description: Read public web pages as Markdown, collect fields from several pages into CSV or JSON, and compare one page across countries through the Ping Network MCP server or HTTP API.
+  paid_api: false
+  capabilities: [js-rendering, markdown-output, structured-extraction]
+  install: npx skills add ping-network/web-scraping-skills
+  skills_sh: ping-network/web-scraping-skills/scrape-web-page
+  added: 2026-12-28
+
+- id: ping-network-residential-proxy-setup
+  name: residential-proxy-setup
+  vendor: ping-network
+  type: official-vendor
+  category: proxies
+  repo: ping-network/web-scraping-skills
+  url: https://github.com/ping-network/web-scraping-skills/tree/main/skills/residential-proxy-setup
+  description: Connect Python requests, Scrapy, Playwright, Puppeteer or Node.js to Ping Network residential proxies and set the country and session.
+  paid_api: true
+  capabilities: [proxies, sdk-guides]
+  install: npx skills add ping-network/web-scraping-skills --skill residential-proxy-setup
+  skills_sh: ping-network/web-scraping-skills/residential-proxy-setup
+  added: 2026-12-28
+
 # --------------------------------------------------------------------------
 # Official: open-source tool and library authors
 # --------------------------------------------------------------------------
@@ -1073,6 +1101,19 @@
   install: npx skills add Aurelix-Solutions-Hub/aurelix-skills
   added: 2026-12-12
 
+- id: fuelmyagent-local-business-leads
+  name: find-business-leads, business-trust-check and more
+  vendor: fuelmyagent
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: FuelMyAgent/local-business-leads
+  url: https://github.com/FuelMyAgent/local-business-leads/tree/main/skills
+  description: Build local business lists with phone, website and email from Google Maps, Yellow Pages and similar directories, and check BBB ratings, through Apify Actors.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add FuelMyAgent/local-business-leads
+  added: 2026-12-29
+
 - id: soldfetch-ebay-data
   name: ebay-data
   vendor: soldfetch
@@ -1100,3 +1141,181 @@
   install: npx skills add karthikbala/FetchX --skill build-crawler
   skills_sh: karthikbala/fetchx/build-crawler
   added: 2026-12-21
+
+- id: privatebyte-web-scraping-api
+  name: web-scraping-api
+  vendor: privatebyte
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: privatebyte-com/skills
+  catalog: true
+  url: https://github.com/privatebyte-com/skills/tree/main/skills/web-scraping-api
+  description: Fetch structured JSON from public social, e-commerce, maps, jobs, finance, and web pages via the PrivateByte Data API.
+  paid_api: true
+  capabilities: [structured-extraction, search, markdown-output, sdk-guides]
+  install: npx skills add privatebyte-com/skills --skill web-scraping-api
+  added: 2026-12-24
+
+- id: webcrawl-crawl
+  name: webcrawl-crawl
+  vendor: webcrawl
+  type: official-tool
+  category: crawling-search
+  repo: brainfish-ai/webcrawl
+  url: https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-crawl
+  catalog: true
+  description: Scrape a URL into clean Markdown, crawl pages under a site, map the URLs on a domain and extract structured data.
+  paid_api: false
+  capabilities: [crawling, markdown-output, structured-extraction, search, open-source]
+  install: npx skills add brainfish-ai/webcrawl --skill webcrawl-crawl
+  skills_sh: brainfish-ai/webcrawl/webcrawl-crawl
+  added: 2026-12-25
+
+- id: webcrawl-web-search
+  name: webcrawl-web-search
+  vendor: webcrawl
+  type: official-tool
+  category: crawling-search
+  repo: brainfish-ai/webcrawl
+  url: https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-web-search
+  catalog: true
+  description: Search the live web, rank results, optionally read the top pages and return Markdown with cited source URLs.
+  paid_api: false
+  capabilities: [search, markdown-output, open-source]
+  install: npx skills add brainfish-ai/webcrawl --skill webcrawl-web-search
+  skills_sh: brainfish-ai/webcrawl/webcrawl-web-search
+  added: 2026-12-25
+
+- id: proxy-monster
+  name: proxy-monster
+  vendor: proxy-monster
+  type: official-vendor
+  category: proxies
+  repo: proxy-monster/docs
+  url: https://github.com/proxy-monster/docs/tree/main/skills/proxy-monster
+  description: Generate proxy lists with country targeting and rotating or sticky sessions, write connection code, and check or order proxies through the proxy.monster MCP server or REST API.
+  paid_api: true
+  capabilities: [proxies, sdk-guides]
+  install: npx skills add proxy-monster/docs
+  added: 2026-12-27
+
+- id: magpie
+  name: magpie
+  vendor: motherlodelab
+  type: official-tool
+  category: crawling-search
+  repo: motherlodelab/magpie
+  url: https://github.com/motherlodelab/magpie/tree/master/skill
+  description: Fetch any page, crawl sites and extract schema-driven JSON or clean markdown from the command line.
+  paid_api: false
+  capabilities: [crawling, structured-extraction, markdown-output, search, anti-bot, open-source]
+  install: npx skills add motherlodelab/magpie
+  added: 2026-12-28
+
+- id: fieldgrid-web-data
+  name: fieldgrid-web-data
+  vendor: fieldgrid
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: fieldgridapi/fieldgrid-mcp
+  url: https://github.com/fieldgridapi/fieldgrid-mcp/tree/main/skills/fieldgrid-web-data
+  description: Extract structured public JSON from Apple App Store, Google Play, Shopify stores, Shopify App Store, Chrome Web Store, ATS job boards, Y Combinator, Hacker News and Bluesky through the FieldGrid remote MCP server.
+  paid_api: false
+  capabilities: [structured-extraction, search]
+  install: npx skills add fieldgridapi/fieldgrid-mcp --skill fieldgrid-web-data
+  skills_sh: fieldgridapi/fieldgrid-mcp/fieldgrid-web-data
+  added: 2026-12-28
+
+- id: replynodes-url-to-markdown
+  name: url-to-markdown
+  vendor: replynodes
+  type: official-vendor
+  category: crawling-search
+  repo: replynodes/replynodes-agent-skills
+  url: https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown
+  catalog: true
+  description: Fetch a public web page as clean Markdown for LLM context through the keyless ReplyNodes Markdown endpoint.
+  paid_api: false
+  capabilities: [markdown-output]
+  install: npx skills add https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown
+  added: 2026-12-29
+
+- id: upvotepulse-reddit-thread-research
+  name: reddit-thread-research
+  vendor: upvotepulse
+  type: official-vendor
+  category: platform-specific
+  repo: upvotepulse/upvotepulse-mcp
+  url: https://github.com/upvotepulse/upvotepulse-mcp/tree/main/skills/reddit-thread-research
+  description: Search public Reddit posts and read nested comment trees and author snapshots through the UpvotePulse read-only MCP server.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add upvotepulse/upvotepulse-mcp --skill reddit-thread-research
+  skills_sh: upvotepulse/upvotepulse-mcp/reddit-thread-research
+  added: 2026-12-29
+
+- id: bowmark
+  name: bowmark
+  vendor: bowmark
+  type: official-vendor
+  category: browser-automation
+  repo: bowmark-ai/skill
+  url: https://github.com/bowmark-ai/skill/tree/main/bowmark
+  description: Run typed functions on live websites to search, check prices and stock, and pull data behind forms or logins.
+  paid_api: true
+  capabilities: [js-rendering, structured-extraction, search]
+  install: npx skills add bowmark-ai/skill --skill bowmark
+  skills_sh: bowmark-ai/skill/bowmark
+  added: 2026-12-30
+
+- id: socialfetch-skills
+  name: socialfetch, social-research, reddit-research, youtube-transcripts and more
+  vendor: socialfetch
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: social-freak-ltd/skills
+  url: https://github.com/social-freak-ltd/skills/tree/main/skills
+  description: Research public profiles, posts, comments, ad libraries and video transcripts across Reddit, YouTube, TikTok, Instagram, X and LinkedIn via the Social Fetch REST API or hosted MCP server.
+  paid_api: true
+  capabilities: [structured-extraction, search, sdk-guides]
+  install: npx skills add social-freak-ltd/skills
+  added: 2026-12-30
+
+- id: insightsocial
+  name: insightsocial
+  vendor: insightsocial
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: insightsocial/skills
+  url: https://github.com/insightsocial/skills/tree/main/skills/insightsocial
+  description: Fetch public social media profiles, posts, comments and transcripts, plus reviews and listings from other sites, through the InsightSocial API, checking the price before each call.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add insightsocial/skills
+  added: 2026-12-30
+
+- id: carabain-digital-apify-agent-skills
+  name: thumbtack-reviews, autoscout24-listings, airbnb-listings and more
+  vendor: carabain-digital
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: carabain-digital/apify-agent-skills
+  url: https://github.com/carabain-digital/apify-agent-skills/tree/main/skills
+  description: Collect customer reviews, car and real estate listings, job postings and other public data through Carabain Digital's Actors on Apify.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add carabain-digital/apify-agent-skills
+  added: 2026-12-30
+
+- id: wayfern
+  name: wayfern
+  vendor: wayfern
+  type: official-vendor
+  category: scraping-apis
+  repo: zhom/wayfern-mcp
+  url: https://github.com/zhom/wayfern-mcp/tree/main/skills/wayfern
+  description: Read web pages as markdown, search Google, Bing and DuckDuckGo, extract JSON, map and crawl sites, and take screenshots through the Wayfern API.
+  paid_api: true
+  capabilities: [anti-bot, js-rendering, crawling, structured-extraction, search, markdown-output]
+  install: npx skills add zhom/wayfern-mcp
+  added: 2026-12-30
