@@ -548,45 +548,17 @@
   added: 2026-12-16
 
 - id: ping-network-scrape-web-page
-  name: scrape-web-page
+  name: scrape-web-page, web-pages-to-csv, compare-page-by-country
   vendor: ping-network
   type: official-vendor
   category: scraping-apis
   repo: ping-network/web-scraping-skills
-  url: https://github.com/ping-network/web-scraping-skills/tree/main/skills/scrape-web-page
-  description: Read a public web page as Markdown or HTML, with optional JavaScript rendering and a choice of country, through the Ping Network MCP server or HTTP API.
+  url: https://github.com/ping-network/web-scraping-skills/tree/main/skills
+  description: Read public web pages as Markdown, collect fields from several pages into CSV or JSON, and compare one page across countries through the Ping Network MCP server or HTTP API.
   paid_api: false
-  capabilities: [js-rendering, markdown-output]
-  install: npx skills add ping-network/web-scraping-skills --skill scrape-web-page
+  capabilities: [js-rendering, markdown-output, structured-extraction]
+  install: npx skills add ping-network/web-scraping-skills
   skills_sh: ping-network/web-scraping-skills/scrape-web-page
-  added: 2026-12-28
-
-- id: ping-network-web-pages-to-csv
-  name: web-pages-to-csv
-  vendor: ping-network
-  type: official-vendor
-  category: crawling-search
-  repo: ping-network/web-scraping-skills
-  url: https://github.com/ping-network/web-scraping-skills/tree/main/skills/web-pages-to-csv
-  description: Collect the same fields from a list of public pages into CSV or JSON, one row per page, with the source URL and the time of reading.
-  paid_api: false
-  capabilities: [js-rendering, structured-extraction]
-  install: npx skills add ping-network/web-scraping-skills --skill web-pages-to-csv
-  skills_sh: ping-network/web-scraping-skills/web-pages-to-csv
-  added: 2026-12-28
-
-- id: ping-network-compare-page-by-country
-  name: compare-page-by-country
-  vendor: ping-network
-  type: official-vendor
-  category: scraping-apis
-  repo: ping-network/web-scraping-skills
-  url: https://github.com/ping-network/web-scraping-skills/tree/main/skills/compare-page-by-country
-  description: Open one public page from several countries and list what differs, such as price, currency, language or stock.
-  paid_api: false
-  capabilities: [js-rendering, markdown-output]
-  install: npx skills add ping-network/web-scraping-skills --skill compare-page-by-country
-  skills_sh: ping-network/web-scraping-skills/compare-page-by-country
   added: 2026-12-28
 
 - id: ping-network-residential-proxy-setup
@@ -1178,9 +1150,9 @@
   repo: privatebyte-com/skills
   catalog: true
   url: https://github.com/privatebyte-com/skills/tree/main/skills/web-scraping-api
-  description: Fetch structured JSON from public social, e-commerce, maps, jobs, finance, and web pages via the PrivateByte Data API, including a zero-signup trial key and keyless MCP mode.
+  description: Fetch structured JSON from public social, e-commerce, maps, jobs, finance, and web pages via the PrivateByte Data API.
   paid_api: true
-  capabilities: [anti-bot, structured-extraction, search, markdown-output, sdk-guides]
+  capabilities: [structured-extraction, search, markdown-output, sdk-guides]
   install: npx skills add privatebyte-com/skills --skill web-scraping-api
   added: 2026-12-24
 
@@ -1227,7 +1199,7 @@
   install: npx skills add proxy-monster/docs
   added: 2026-12-27
 
-# --------------------------------------------------------------------------- id: magpie
+- id: magpie
   name: magpie
   vendor: motherlodelab
   type: official-tool
@@ -1236,12 +1208,12 @@
   url: https://github.com/motherlodelab/magpie/tree/master/skill
   description: Fetch any page, crawl sites and extract schema-driven JSON or clean markdown from the command line.
   paid_api: false
-  capabilities: [crawling, structured-extraction, markdown-output, search, anti-bot]
+  capabilities: [crawling, structured-extraction, markdown-output, search, anti-bot, open-source]
   install: npx skills add motherlodelab/magpie
   added: 2026-12-28
 
 - id: fieldgrid-web-data
-  name: fieldgrid-web-data, app-store-review-intelligence and startup-jobs-intel
+  name: fieldgrid-web-data
   vendor: fieldgrid
   type: official-vendor
   category: pre-built-scrapers
@@ -1258,14 +1230,14 @@
   name: url-to-markdown
   vendor: replynodes
   type: official-vendor
-  category: scraping-apis
+  category: crawling-search
   repo: replynodes/replynodes-agent-skills
   url: https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown
   catalog: true
   description: Fetch a public web page as clean Markdown for LLM context through the keyless ReplyNodes Markdown endpoint.
   paid_api: false
   capabilities: [markdown-output]
-  install: npx skills add replynodes/replynodes-agent-skills
+  install: npx skills add https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown
   added: 2026-12-29
 
 - id: upvotepulse-reddit-thread-research
@@ -1307,4 +1279,43 @@
   paid_api: true
   capabilities: [structured-extraction, search, sdk-guides]
   install: npx skills add social-freak-ltd/skills
+  added: 2026-12-30
+
+- id: insightsocial
+  name: insightsocial
+  vendor: insightsocial
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: insightsocial/skills
+  url: https://github.com/insightsocial/skills/tree/main/skills/insightsocial
+  description: Fetch public social media profiles, posts, comments and transcripts, plus reviews and listings from other sites, through the InsightSocial API, checking the price before each call.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add insightsocial/skills
+  added: 2026-12-30
+
+- id: carabain-digital-apify-agent-skills
+  name: thumbtack-reviews, autoscout24-listings, airbnb-listings and more
+  vendor: carabain-digital
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: carabain-digital/apify-agent-skills
+  url: https://github.com/carabain-digital/apify-agent-skills/tree/main/skills
+  description: Collect customer reviews, car and real estate listings, job postings and other public data through Carabain Digital's Actors on Apify.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add carabain-digital/apify-agent-skills
+  added: 2026-12-30
+
+- id: wayfern
+  name: wayfern
+  vendor: wayfern
+  type: official-vendor
+  category: scraping-apis
+  repo: zhom/wayfern-mcp
+  url: https://github.com/zhom/wayfern-mcp/tree/main/skills/wayfern
+  description: Read web pages as markdown, search Google, Bing and DuckDuckGo, extract JSON, map and crawl sites, and take screenshots through the Wayfern API.
+  paid_api: true
+  capabilities: [anti-bot, js-rendering, crawling, structured-extraction, search, markdown-output]
+  install: npx skills add zhom/wayfern-mcp
   added: 2026-12-30

@@ -258,3 +258,15 @@
   name: Social Fetch
   site: https://www.socialfetch.dev
   kind: Social media data API and hosted MCP server
+- id: insightsocial
+  name: InsightSocial
+  site: https://www.insightsocial.app
+  kind: Social media data API
+- id: carabain-digital
+  name: Carabain Digital
+  site: https://apify.com/carabain-digital
+  kind: Pre-built scrapers on Apify
+- id: wayfern
+  name: Wayfern
+  site: https://wayfern.com
+  kind: Hosted browser & scraping API
