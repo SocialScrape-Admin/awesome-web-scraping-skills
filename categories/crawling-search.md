@@ -15,6 +15,10 @@ Crawl whole sites, search the web and turn pages into clean markdown or JSON.
 - [**searchapi**](https://github.com/SearchApi/Agent-skills/tree/main/skills/searchapi) by [SearchApi](https://www.searchapi.io) - Get Google, Bing, YouTube, Amazon, Maps, Shopping, News and other search results through the SearchApi API (JSON) or its hosted MCP server, and fetch the HTML of any public page, with or without running its JavaScript.<br><sub>⭐ 9 · 🔑 API key · `Search` · `JSON` · `JS`</sub>
 - [**web-extract**](https://github.com/epistemedeus/x402-data-gateway-skills/tree/main/skills/web-extract) by [SameDayDesk](https://agents.samedaydesk.com) - Read public HTTPS pages as Markdown or structured JSON through the pay-per-call SameDayDesk API, with a small daily free allowance.<br><sub>🔑 API key · `JSON` · `Markdown`</sub>
 - [**citrel-url-to-markdown**](https://github.com/guptaprakhariitr/citrel-skills/tree/main/skills/citrel-url-to-markdown) by [Citrel Reader](https://reader.citrel.ai) - Read a public web page, PDF or JavaScript app as markdown, and report bot checks, logins and paywalls instead of getting around them.<br><sub>🆓 Free · `JS` · `Markdown`</sub>
+- [**webcrawl-crawl**](https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-crawl) by [Webcrawl](https://webcrawl.app) - Scrape a URL into clean Markdown, crawl pages under a site, map the URLs on a domain and extract structured data.<br><sub>🆓 Free · `Crawl` · `Markdown` · `JSON` · `Search`</sub>
+- [**webcrawl-web-search**](https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-web-search) by [Webcrawl](https://webcrawl.app) - Search the live web, rank results, optionally read the top pages and return Markdown with cited source URLs.<br><sub>🆓 Free · `Search` · `Markdown`</sub>
+- [**magpie**](https://github.com/motherlodelab/magpie/tree/master/skill) by [Magpie](https://magpiescraper.com) - Fetch any page, crawl sites and extract schema-driven JSON or clean markdown from the command line.<br><sub>🆓 Free · `Crawl` · `JSON` · `Markdown` · `Search` · `Anti-bot`</sub>
+- [**url-to-markdown**](https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown) by [ReplyNodes](https://replynodes.com) - Fetch a public web page as clean Markdown for LLM context through the keyless ReplyNodes Markdown endpoint.<br><sub>🆓 Free · `Markdown`</sub>
 
 <details><summary>Install</summary>
 
@@ -27,6 +31,10 @@ npx skills add scrapfly/skills
 npx skills add searchapi/agent-skills
 npx skills add epistemedeus/x402-data-gateway-skills --skill web-extract
 npx skills add guptaprakhariitr/citrel-skills
+npx skills add brainfish-ai/webcrawl --skill webcrawl-crawl
+npx skills add brainfish-ai/webcrawl --skill webcrawl-web-search
+npx skills add motherlodelab/magpie
+npx skills add https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown
 ```
 
 </details>

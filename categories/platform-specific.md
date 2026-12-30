@@ -16,6 +16,7 @@ Skills built for one platform or data source (social networks, e-commerce, SERPs
 - [**youtube-transcript**](https://github.com/Plainprobe/plainprobe-skills/tree/main/skills/youtube-transcript) by [Plainprobe](https://apify.com/plainprobe) - Get transcripts of YouTube videos, playlists, channels or search results as clean text, timestamped segments and RAG-ready chunks through the Plainprobe Actor on Apify.<br><sub>🔑 API key · `JSON`</sub>
 - [**youtube-transcript**](https://github.com/TranscriptFetch/youtube-transcript-skill/tree/main/skills/youtube-transcript) by [TranscriptFetch](https://transcriptfetch.com) - Get YouTube video transcripts with timestamps, with AI transcription when a video has no captions, and find videos by search, channel or playlist through the TranscriptFetch API.<br><sub>🔑 API key · `JSON` · `Search`</sub>
 - [**open-aso**](https://github.com/Weld00/open-aso) by [ASOAPI](https://asoapi.dev) - Fetch App Store and Google Play app details, reviews, charts and keyword data through ASOAPI for competitor and app store optimization research.<br><sub>🔑 API key · `JSON` · `Search`</sub>
+- [**reddit-thread-research**](https://github.com/upvotepulse/upvotepulse-mcp/tree/main/skills/reddit-thread-research) by [UpvotePulse](https://upvotepulse.com/) - Search public Reddit posts and read nested comment trees and author snapshots through the UpvotePulse read-only MCP server.<br><sub>🔑 API key · `JSON` · `Search`</sub>
 
 <details><summary>Install</summary>
 
@@ -29,6 +30,7 @@ npx skills add arcmira/mcp --skill youtube-transcript-search
 npx skills add Plainprobe/plainprobe-skills --skill youtube-transcript
 npx skills add TranscriptFetch/youtube-transcript-skill
 npx skills add Weld00/open-aso --skill open-aso
+npx skills add upvotepulse/upvotepulse-mcp --skill reddit-thread-research
 ```
 
 </details>

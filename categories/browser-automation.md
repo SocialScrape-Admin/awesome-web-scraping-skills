@@ -20,6 +20,7 @@ Let the agent drive a real (local or cloud) browser to click, scroll, log in and
 - [**gripui-cli**](https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui) by [DOSAYGO](https://gripui.com/docs) - Drive your own local Chrome or Firefox through page snapshots and numbered action refs, reusing signed-in sessions and handing CAPTCHAs and MFA to a person.<br><sub>🔑 API key · `Browser`</sub>
 - [**staticbox**](https://github.com/staticbox-co/staticbox/tree/main/skills/staticbox) by [StaticBox](https://staticbox.co) - Drive a hosted Chrome that keeps its tabs and sign-ins between sessions, to open pages, read text, fill in forms and take screenshots.<br><sub>🔑 API key · `Browser` · `JS`</sub>
 - [**tabgecko-browser**](https://github.com/Sucukdeluxe/tabgecko-mcp) by [TabGecko](https://tabgecko.com) - Control isolated Chromium and Firefox browser profiles, per-profile proxies, cookies, DevTools, and page actions through TabGecko MCP or CLI.<br><sub>🔑 API key · `Anti-bot` · `Browser` · `JS` · `Markdown` · `Proxies`</sub>
+- [**bowmark**](https://github.com/bowmark-ai/skill/tree/main/bowmark) by [Bowmark](https://bowmark.ai) - Run typed functions on live websites to search, check prices and stock, and pull data behind forms or logins.<br><sub>🔑 API key · `JS` · `JSON` · `Search`</sub>
 
 <details><summary>Install</summary>
 
@@ -37,6 +38,7 @@ npm install -g scrapeless-scraping-browser
 npx skills add DO-SAY-GO/grip-plugin --skill gripui-cli
 npx skills add staticbox-co/staticbox --skill staticbox
 npx skills add Sucukdeluxe/tabgecko-mcp --skill tabgecko-browser
+npx skills add bowmark-ai/skill --skill bowmark
 ```
 
 </details>

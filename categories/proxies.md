@@ -8,11 +8,15 @@ Configure proxy pools, geo-targeting and rotation correctly.
 ## Official
 
 - [**proxies, web-unblocker, web-scraper-api, agent-browser and more**](https://github.com/oxylabs/agent-skills/tree/main/skills) by [Oxylabs](https://oxylabs.io) - Generate correct proxy connection strings and geo-targeting, use Web Unblocker and the Web Scraper API, and drive remote browsers over CDP.<br><sub>⭐ 867 (+1 this week) · 🔑 API key · `Proxies` · `Anti-bot` · `Browser`</sub>
+- [**residential-proxy-setup**](https://github.com/ping-network/web-scraping-skills/tree/main/skills/residential-proxy-setup) by [Ping Network](https://pingnetwork.io) - Connect Python requests, Scrapy, Playwright, Puppeteer or Node.js to Ping Network residential proxies and set the country and session.<br><sub>🔑 API key · `Proxies` · `SDK`</sub>
+- [**proxy-monster**](https://github.com/proxy-monster/docs/tree/main/skills/proxy-monster) by [proxy.monster](https://proxy.monster) - Generate proxy lists with country targeting and rotating or sticky sessions, write connection code, and check or order proxies through the proxy.monster MCP server or REST API.<br><sub>🔑 API key · `Proxies` · `SDK`</sub>
 
 <details><summary>Install</summary>
 
 ```bash
 npx skills add oxylabs/agent-skills
+npx skills add ping-network/web-scraping-skills --skill residential-proxy-setup
+npx skills add proxy-monster/docs
 ```
 
 </details>

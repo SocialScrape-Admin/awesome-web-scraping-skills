@@ -22,6 +22,8 @@ Hosted APIs that fetch pages for you and deal with blocks, CAPTCHAs and JavaScri
 - [**scrappey**](https://github.com/pim97/scrappey-skill) by [Scrappey](https://scrappey.com) - Fetch and render pages through the Scrappey API, with browser actions, reusable sessions, proxies and JSON extraction from a schema.<br><sub>🔑 API key · `JS` · `Browser` · `JSON` · `Proxies`</sub>
 - [**@decodo/agent-skills**](https://decodo.com/agent-skills) by [Decodo](https://decodo.com) - Route web data tasks and failed fetches to the Decodo CLI, MCP server or API, returning markdown by default.<br><sub>🔑 API key · `Anti-bot` · `Proxies` · `Markdown`</sub>
 - [**Olostep skills**](https://docs.olostep.com/integrations/clawhub) by [Olostep](https://www.olostep.com) - Six core skills for scraping, crawling and batch jobs, plus a bundled MCP server.<br><sub>🔑 API key · `Crawl` · `JS`</sub>
+- [**scrape-web-page, web-pages-to-csv, compare-page-by-country**](https://github.com/ping-network/web-scraping-skills/tree/main/skills) by [Ping Network](https://pingnetwork.io) - Read public web pages as Markdown, collect fields from several pages into CSV or JSON, and compare one page across countries through the Ping Network MCP server or HTTP API.<br><sub>🆓 Free · `JS` · `Markdown` · `JSON`</sub>
+- [**wayfern**](https://github.com/zhom/wayfern-mcp/tree/main/skills/wayfern) by [Wayfern](https://wayfern.com) - Read web pages as markdown, search Google, Bing and DuckDuckGo, extract JSON, map and crawl sites, and take screenshots through the Wayfern API.<br><sub>🔑 API key · `Anti-bot` · `JS` · `Crawl` · `JSON` · `Search` · `Markdown`</sub>
 
 <details><summary>Install</summary>
 
@@ -41,6 +43,8 @@ git clone https://github.com/zytelabs/claude-webscraping-skills ~/.claude/skills
 npx skills add pim97/scrappey-skill
 see https://decodo.com/agent-skills
 see https://docs.olostep.com/integrations/clawhub
+npx skills add ping-network/web-scraping-skills
+npx skills add zhom/wayfern-mcp
 ```
 
 </details>

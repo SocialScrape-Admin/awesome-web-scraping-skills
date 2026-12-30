@@ -17,6 +17,12 @@ Ready-made scrapers for popular sites (Amazon, LinkedIn, Google Maps, TikTok…)
 - [**social-media-api, tiktok-api, instagram-api and more**](https://github.com/nikhonit/social-media-api-skills) by [ScraperSocial](https://scrapersocial.com) - Look up public profiles, posts, comments, search results and video transcripts on TikTok, Instagram, LinkedIn, X and other social platforms through the ScraperSocial API.<br><sub>🔑 API key · `JSON`</sub>
 - [**handlehaul**](https://github.com/handlehaul/handlehaul-skill/tree/main/handlehaul) by [HandleHaul](https://handlehaul.com) - Fetch public social media data through the HandleHaul API or MCP server for creator research, comment analysis and video transcripts.<br><sub>🔑 API key · `JSON` · `Search`</sub>
 - [**scrapingrabbit**](https://github.com/scrapingrabbit/scrapingrabbit-skills/tree/main/skills/scrapingrabbit) by [ScrapingRabbit](https://scrapingrabbit.com) - Fetch YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data as JSON through the ScrapingRabbit API.<br><sub>🔑 API key · `JSON` · `Search`</sub>
+- [**find-business-leads, business-trust-check and more**](https://github.com/FuelMyAgent/local-business-leads/tree/main/skills) by [FuelMyAgent](https://fuelmyagent.com) - Build local business lists with phone, website and email from Google Maps, Yellow Pages and similar directories, and check BBB ratings, through Apify Actors.<br><sub>🔑 API key · `JSON`</sub>
+- [**web-scraping-api**](https://github.com/privatebyte-com/skills/tree/main/skills/web-scraping-api) by [PrivateByte](https://privatebyte.com/data) - Fetch structured JSON from public social, e-commerce, maps, jobs, finance, and web pages via the PrivateByte Data API.<br><sub>🔑 API key · `JSON` · `Search` · `Markdown` · `SDK`</sub>
+- [**fieldgrid-web-data**](https://github.com/fieldgridapi/fieldgrid-mcp/tree/main/skills/fieldgrid-web-data) by [FieldGrid](https://fieldgrid-mcp.pages.dev) - Extract structured public JSON from Apple App Store, Google Play, Shopify stores, Shopify App Store, Chrome Web Store, ATS job boards, Y Combinator, Hacker News and Bluesky through the FieldGrid remote MCP server.<br><sub>🆓 Free · `JSON` · `Search`</sub>
+- [**socialfetch, social-research, reddit-research, youtube-transcripts and more**](https://github.com/social-freak-ltd/skills/tree/main/skills) by [Social Fetch](https://www.socialfetch.dev) - Research public profiles, posts, comments, ad libraries and video transcripts across Reddit, YouTube, TikTok, Instagram, X and LinkedIn via the Social Fetch REST API or hosted MCP server.<br><sub>🔑 API key · `JSON` · `Search` · `SDK`</sub>
+- [**insightsocial**](https://github.com/insightsocial/skills/tree/main/skills/insightsocial) by [InsightSocial](https://www.insightsocial.app) - Fetch public social media profiles, posts, comments and transcripts, plus reviews and listings from other sites, through the InsightSocial API, checking the price before each call.<br><sub>🔑 API key · `JSON` · `Search`</sub>
+- [**thumbtack-reviews, autoscout24-listings, airbnb-listings and more**](https://github.com/carabain-digital/apify-agent-skills/tree/main/skills) by [Carabain Digital](https://apify.com/carabain-digital) - Collect customer reviews, car and real estate listings, job postings and other public data through Carabain Digital's Actors on Apify.<br><sub>🔑 API key · `JSON`</sub>
 
 <details><summary>Install</summary>
 
@@ -31,6 +37,12 @@ npx skills add FeedMCP/skills
 npx skills add nikhonit/social-media-api-skills
 npx skills add handlehaul/handlehaul-skill
 npx skills add scrapingrabbit/scrapingrabbit-skills
+npx skills add FuelMyAgent/local-business-leads
+npx skills add privatebyte-com/skills --skill web-scraping-api
+npx skills add fieldgridapi/fieldgrid-mcp --skill fieldgrid-web-data
+npx skills add social-freak-ltd/skills
+npx skills add insightsocial/skills
+npx skills add carabain-digital/apify-agent-skills
 ```
 
 </details>
