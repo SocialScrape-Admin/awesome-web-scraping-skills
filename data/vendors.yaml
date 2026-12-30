@@ -214,3 +214,7 @@
   name: TabGecko
   site: https://tabgecko.com
   kind: Anti-detect browser with MCP & RPA
+- id: privatebyte
+  name: PrivateByte
+  site: https://privatebyte.com/data
+  kind: Structured web data API and proxy infrastructure
