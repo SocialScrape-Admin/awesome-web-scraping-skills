@@ -1295,3 +1295,16 @@
   install: npx skills add bowmark-ai/skill --skill bowmark
   skills_sh: bowmark-ai/skill/bowmark
   added: 2026-12-30
+
+- id: socialfetch-skills
+  name: socialfetch, social-research, reddit-research, youtube-transcripts and more
+  vendor: socialfetch
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: social-freak-ltd/skills
+  url: https://github.com/social-freak-ltd/skills/tree/main/skills
+  description: Research public profiles, posts, comments, ad libraries and video transcripts across Reddit, YouTube, TikTok, Instagram, X and LinkedIn via the Social Fetch REST API or hosted MCP server.
+  paid_api: true
+  capabilities: [structured-extraction, search, sdk-guides]
+  install: npx skills add social-freak-ltd/skills
+  added: 2026-12-30

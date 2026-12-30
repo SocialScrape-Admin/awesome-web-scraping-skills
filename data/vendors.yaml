@@ -254,3 +254,7 @@
   name: Bowmark
   site: https://bowmark.ai
   kind: Typed functions for live websites
+- id: socialfetch
+  name: Social Fetch
+  site: https://www.socialfetch.dev
+  kind: Social media data API and hosted MCP server
